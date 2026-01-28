@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.env.local
+.git
+.gitignore
+README.md
+API_TESTING_GUIDE.md
+*.postman_collection.json
+.vscode
+.idea
+.DS_Store
